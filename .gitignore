@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# Secrets
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Runtime outputs
+outputs/*.md
+outputs/*.txt
+workspace/*
+
+# Prefect
+.prefect/
+
+# Keep directory structure
+!outputs/.gitkeep
+!workspace/.gitkeep
